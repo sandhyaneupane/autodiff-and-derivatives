@@ -1,0 +1,93 @@
+# Autodiff and Derivatives (CPU vs GPU)
+
+## Overview
+
+This project explores **automatic differentiation (autodiff)** and numerical derivative computation, with a focus on comparing performance and behavior on **CPU vs GPU environments**.
+
+The implementation demonstrates how gradients can be computed programmatically and how hardware acceleration impacts performance.
+
+---
+
+## Features
+
+* Implementation of derivative computation and autodiff techniques
+* Comparison between CPU and GPU execution
+* Visualization of results using plots
+* Experiments conducted in notebooks with clean modular code in Python
+
+---
+
+## Project Structure
+
+```
+autodiff-and-derivatives/
+│
+├── src/
+│   ├── autodiff_cpu.py        # CPU-based implementation
+│   ├── autodiff_gpu.py        # GPU-based implementation
+│
+├── notebooks/
+│   ├── autodiff_cpu_demo.ipynb
+│   ├── autodiff_gpu_demo.ipynb
+│
+├── results/                   # (Optional) generated plots
+└── README.md
+```
+
+---
+
+## Technologies Used
+
+* Python
+* NumPy / PyTorch
+* Google Colab (for experimentation)
+* Matplotlib (for visualization)
+
+---
+
+## Key Insights
+
+* GPU acceleration significantly improves performance for large-scale computations
+* Autodiff simplifies gradient computation compared to manual derivatives
+* Numerical stability and precision can vary depending on implementation
+
+---
+
+## How to Run
+
+### Clone the repository
+
+```
+git clone https://github.com/your-username/autodiff-and-derivatives.git
+cd autodiff-and-derivatives
+```
+
+### Run Python scripts
+
+```
+python src/autodiff_cpu.py
+python src/autodiff_gpu.py
+```
+
+### Open notebooks
+
+Use Jupyter Notebook or Google Colab to explore:
+
+```
+notebooks/autodiff_cpu_demo.ipynb
+notebooks/autodiff_gpu_demo.ipynb
+```
+
+---
+
+## Future Improvements
+
+* Extend to higher-order derivatives
+* Benchmark across different hardware configurations
+* Integrate with deep learning models
+
+---
+
+## Author
+
+Sandhya Neupane
